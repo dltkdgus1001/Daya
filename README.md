@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/daya-logo.svg" alt="Daya 로고" width="220" /></p>
+
 # Daya 🌱
 ### 외식은 자유롭게, 건강한 식생활은 꾸준하게.
 
